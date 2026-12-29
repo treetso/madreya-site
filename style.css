@@ -91,3 +91,4 @@ audio{display:block;width:100%;height:46px;margin:16px 0 4px}
 .hero p{text-wrap:balance}.svc{display:flex;flex-direction:column}.svc .pills{margin-block:auto;padding-top:28px}
 @media(max-width:760px){.dots span:nth-child(n){transform:none}.dots span:nth-child(3n+2){transform:translateY(34%)}}
 .gcal{display:block;width:100%;height:760px;border:0}
+@media(max-width:760px){.gcal{height:1250px}}
