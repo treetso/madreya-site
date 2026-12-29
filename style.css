@@ -90,3 +90,4 @@ audio{display:block;width:100%;height:46px;margin:16px 0 4px}
 @media(max-width:760px){.steps.four{grid-template-columns:minmax(0,1fr)}.dots{grid-template-columns:repeat(3,minmax(0,1fr))}.dots span{font-size:14px}.more{display:grid!important}}
 .hero p{text-wrap:balance}.svc{display:flex;flex-direction:column}.svc .pills{margin-block:auto;padding-top:28px}
 @media(max-width:760px){.dots span:nth-child(n){transform:none}.dots span:nth-child(3n+2){transform:translateY(34%)}}
+.gcal{display:block;width:100%;height:760px;border:0}
