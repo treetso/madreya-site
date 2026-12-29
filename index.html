@@ -1,50 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<title>MADREYA | More customers for local service businesses</title>
+<meta name="description" content="MADREYA brings new customers to local service businesses, from the first ad to the booked visit.">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MADREYA | Automation for local businesses</title>
-<meta name="description" content="MADREYA builds automation and AI phone and text systems for dental clinics, home services and real estate teams in the Seattle and Tacoma area.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Inter:wght@400;600&display=swap">
 <link rel="stylesheet" href="style.css">
+<meta property="og:title" content="We bring new customers to your business">
+<meta property="og:description" content="MADREYA brings new customers to local service businesses, from the first ad to the booked visit.">
 </head>
 <body>
-<header>
-  <a class="logo" href="index.html">MADREYA</a>
-  <nav><a href="#services">Services</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
-</header>
+<header class="top"><div class="in"><a class="logo" href="index.html">MADREYA</a><nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#who">Who it’s for</a><a href="#contact">Contact</a><a class="keep" href="book.html">Book a call</a></nav></div></header>
 <main>
-  <h1>Never miss a lead or a booking again.</h1>
-  <p class="lead">MADREYA builds automation and AI phone and text systems for local businesses: dental and medical clinics, home services and real estate teams in Kent, Auburn, Renton, Federal Way and Tacoma.</p>
-
-  <h2 id="services">What we build</h2>
-  <div class="grid">
-    <div class="card"><h3>Patient and customer reactivation</h3><p>Friendly text campaigns that bring past patients and customers back, with replies handled and bookings added to your calendar.</p></div>
-    <div class="card"><h3>Speed-to-lead follow-up</h3><p>New web leads get a call or text within a minute, with follow-ups until they book.</p></div>
-    <div class="card"><h3>AI receptionist</h3><p>An AI voice agent that answers after-hours calls, books appointments and transfers urgent calls to your team.</p></div>
-    <div class="card"><h3>CRM and workflow automation</h3><p>Pipelines, reminders and integrations built in GoHighLevel, n8n, Make and Zapier.</p></div>
-  </div>
-
-  <h2 id="contact">Contact us and get text updates</h2>
-  <p>Leave your details and we will get back to you within one business day.</p>
-  <form id="signup" onsubmit="event.preventDefault(); document.getElementById('thanks').style.display='block'; this.reset();">
-    <label for="name">Full name</label>
-    <input id="name" name="name" type="text" required autocomplete="name">
-    <label for="email">Email</label>
-    <input id="email" name="email" type="email" required autocomplete="email">
-    <label for="phone">Mobile phone</label>
-    <input id="phone" name="phone" type="tel" autocomplete="tel">
-    <label class="consent" for="sms_consent">
-      <input id="sms_consent" name="sms_consent" type="checkbox" value="yes">
-      <span>By checking this box, I agree to receive text messages from MADREYA about my inquiry, appointment reminders and project updates at the phone number provided. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for help. Consent is not a condition of any purchase. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</span>
-    </label>
-    <button type="submit">Send</button>
-    <p id="thanks">Thanks, we received your details.</p>
-    <p class="note">The text-message box is optional and is never pre-checked. You can contact us without agreeing to texts.</p>
-  </form>
+<section class="hero"><div class="in">
+<h1>We bring new customers to your business<svg viewBox="0 0 60 38" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M2 36 20 16l12 10L57 3M42 3h15v15"/></svg></h1>
+<p>You focus on good service. From the first ad to the booked visit, we take care of the rest.</p>
+<a class="btn" href="book.html">Book a call<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+<div class="cards">
+<div class="card svc"><h3>Services</h3><div class="pills"><span class="k" style="transform:rotate(2deg)">Lead generation</span><span class="" style="transform:rotate(-3deg)">Paid ads</span><span class="k" style="transform:rotate(5deg)">AI receptionist</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></svg><span class="" style="transform:rotate(-4deg)">Booking</span><span class="" style="transform:rotate(4deg)">Automation</span><span class="k" style="transform:rotate(-1deg)">Lead tracking</span></div></div>
+<div class="col"><div class="card ink"><div class="big">7x</div><p>Reply to a new lead within the hour and you are nearly 7 times as likely to have a real conversation as someone who waits an hour longer. <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads">Harvard Business Review, 2011</a></p></div>
+<div class="card"><div class="big">24/7</div><p>Your calls get answered, even when you’re on a job or asleep.</p></div></div>
+<div class="card lead"><h3>Hear a call being answered</h3><p>No heat, 9:14 at night. Listen to the AI receptionist take the call.</p>
+<audio id="call" controls preload="metadata" src="sample-call.mp3"></audio>
+<div><time>9:14 PM</time><span>The customer sees the ad and calls</span></div><div><time>9:15 PM</time><span>A visit time is held</span></div><div class="got"><time>Next day</time><span>The owner confirms the job</span></div>
+<p class="note">Sample call with AI voices and made-up names.</p></div>
+</div></div></section>
+<section class="band white" id="services"><div class="in">
+<h2>Everything between the first ad and the finished job</h2>
+<div class="steps four">
+<div><h3>Lead generation</h3><p>Ads on Facebook, Instagram and Google that put your name in front of people nearby who need you. You set the budget, and nothing runs until you say yes.</p></div>
+<div><h3>AI receptionist</h3><p>Picks up when you can’t, day or night. It answers questions, takes the details and passes urgent calls to you.</p></div>
+<div><h3>Booking and lead tracking</h3><p>Every call and message in one list, with the visit time held for you to confirm and the ad it came from.</p></div>
+<div><h3>Automation</h3><p>Your calls, forms, calendar and customer list connected, so nothing gets typed twice or forgotten.</p></div>
+</div></div></section>
+<section class="band sunny" id="results" hidden><div class="in"><h2>Results for our clients</h2><div class="cards" id="results-list"></div></div></section>
+<section class="band" id="how"><div class="in">
+<h2>How it works, in three steps</h2>
+<div class="steps">
+<div><h3>Someone nearby needs your help</h3><p>They see you on Facebook, Instagram or Google, with your name and the area you serve.</p></div>
+<div><h3>They get an answer right away</h3><p>If you are with a customer or it is after hours, the AI receptionist takes the details and asks for a time that suits them.</p></div>
+<div><h3>You confirm and do the work</h3><p>You see the lead, the call and the requested time in one place. You decide what goes on the schedule.</p></div>
+</div></div></section>
+<section class="band white" id="who"><div class="in two">
+<div class="dots"><span class="y">Heating and cooling</span><span class="">Plumbing</span><span class="">Roofing</span><span class="">Electrical</span><span class="">Dental clinics</span><span class="y">Real estate</span><span class="">Cleaning</span><span class="">Lawn care</span><span class="more">And more</span></div>
+<div><h2>Made for local service businesses</h2><p>If customers call you, book you or invite you into their home, this is for you.</p><p>On the call, we show you a working demo first. If it’s a fit, we agree on a plan that suits how many calls you get. If it isn’t, we stop there.</p></div>
+</div></section>
+<section class="sun"><div class="run" aria-hidden="true"><span>Let’s work together<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></svg></span><span>Let’s work together<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></svg></span><span>Let’s work together<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></svg></span><span>Let’s work together<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></svg></span><span>Let’s work together<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></svg></span><span>Let’s work together<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c1 8 4 11 12 12-8 1-11 4-12 12-1-8-4-11-12-12 8-1 11-4 12-12z"/></svg></span></div>
+<h2>Let’s fill your calendar</h2>
+<a class="btn blk" href="book.html">Book a call<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a></section>
+<section class="band" id="contact"><div class="in two contact" style="align-items:start">
+<div><h2>Rather write first?</h2><p>Send us a note and we will get back to you within one business day.</p><p>Or call <a href="tel:+12535183070">+1 (253) 518-3070</a>.</p></div>
+<form id="signup">
+<label for="name" style="margin-top:0">Full name</label><input id="name" name="name" type="text" required autocomplete="name">
+<label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email">
+<label for="phone">Mobile phone</label><input id="phone" name="phone" type="tel" autocomplete="tel">
+<label class="consent" for="sms_consent"><input id="sms_consent" name="sms_consent" type="checkbox" value="yes"><span>By checking this box, I agree to receive text messages from MADREYA about my inquiry, appointment reminders and project updates at the phone number provided. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for help. Consent is not a condition of any purchase. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</span></label>
+<button class="btn" type="submit">Write the email<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></button>
+<p id="thanks" hidden>Your email app should now be open with your details filled in. Press send there. If nothing opened, write to tirthesh@madreya.com.</p>
+<p class="note">The text-message box is optional and is never pre-checked. You can contact us without agreeing to texts.</p>
+</form>
+</div></section>
 </main>
-<footer>
-  MADREYA, operated by Tirthesh Padwal, Kent, Washington, USA. Phone: +1 (253) 518-3070. Email: <a href="mailto:tirthesh@madreya.com">tirthesh@madreya.com</a><br>
-  <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Conditions</a>
-</footer>
+<footer><div class="in">
+<p>MADREYA, operated by Tirthesh Padwal, Kent, Washington, USA. Phone: <a href="tel:+12535183070">+1 (253) 518-3070</a>. Email: <a href="mailto:tirthesh@madreya.com">tirthesh@madreya.com</a></p>
+<p><a href="privacy.html">Privacy Policy</a> &nbsp; <a href="terms.html">Terms &amp; Conditions</a></p>
+</div></footer>
+<script src="settings.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
